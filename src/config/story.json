@@ -1,0 +1,3339 @@
+{
+  "title": "Missione: Salva il Natale",
+  "subtitle": "Una missione (non proprio volontaria) per salvare il Natale",
+  "package": 1,
+  "landingPageUrl": "https://ildev-devil.github.io/level_up/",
+  "backgroundMusic": "audio/jingle-bit-adventure.mp3",
+  "homeBackground": {
+    "desktop": "images/backgrounds/villaggio-natalizio.png",
+    "mobile": "images/backgrounds/villaggio-natalizio-mobile.png"
+  },
+  "endMessage": "Buon Natale, {{p.nome}}! Grazie per aver salvato il Natale (e per il lavoro non retribuito).",
+  "characters": {
+    "Narratore": {
+      "image": "",
+      "name": "",
+      "genere": "F"
+    },
+    "Protagonista": {
+      "image": "",
+      "name": "",
+      "genere": "M"
+    },
+    "Grumpo": {
+      "image": "images/characters/Grumpo.png",
+      "name": "Grumpo"
+    },
+    "Babbo Natale": {
+      "image": "images/characters/babbo-natale.png",
+      "name": "Babbo Natale"
+    },
+    "Bussola": {
+      "image": "images/characters/bussola.png",
+      "name": "Bussola"
+    },
+    "Fiocco": {
+      "image": "images/characters/fiocco.png",
+      "name": "Fiocco"
+    },
+    "Tutti": {
+      "image": "",
+      "name": "Tutti"
+    }
+  },
+  "items": {
+    "cronostella": {
+      "image": "images/items/cronostella.png",
+      "name": "Il Cronostella"
+    },
+    "manuale": {
+      "image": "images/items/manuale.png",
+      "name": "Manuale del Cronostella"
+    },
+    "regalo": {
+      "image": "images/items/regalo.png",
+      "name": "Ultimo regalo da consegnare"
+    },
+    "tazza": {
+      "image": "images/items/tazza.png",
+      "name": "Una tazza"
+    }
+  },
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Prologo",
+      "background": {
+        "desktop": "images/backgrounds/soggiorno.png",
+        "mobile": "images/backgrounds/soggiorno-mobile.png"
+      },
+      "dialogues": [
+        {
+          "id": 1,
+          "character": "Narratore",
+          "text": "Ciao, {{p.nome}}!",
+          "type": "dialogue"
+        },
+        {
+          "id": 2,
+          "character": "Narratore",
+          "text": "Oggi voglio raccontarti una storia.",
+          "type": "dialogue"
+        },
+        {
+          "id": 3,
+          "character": "Narratore",
+          "text": "Una storia di coraggio, sacrificio, amicizia e magia.",
+          "type": "dialogue"
+        },
+        {
+          "id": 4,
+          "character": "Narratore",
+          "text": "Una storia che verrà tramandata di generazione in generazione.",
+          "type": "dialogue"
+        },
+        {
+          "id": 5,
+          "character": "Narratore",
+          "text": "O almeno fino al prossimo Natale.",
+          "type": "dialogue"
+        },
+        {
+          "id": 6,
+          "character": "Narratore",
+          "text": "Questa è la straordinaria storia di come {{p.nome}} ha salvato il Natale.",
+          "type": "dialogue"
+        },
+        {
+          "id": 7,
+          "character": "Narratore",
+          "text": "Ovviamente, senza averlo minimamente chiesto.",
+          "type": "dialogue"
+        },
+        {
+          "id": 8,
+          "character": "Narratore",
+          "text": "Tutto ebbe inizio durante una tranquilla vigilia di Natale...",
+          "type": "dialogue"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Capitolo 1: Un'offerta di lavoro indesiderata",
+      "background": {
+        "desktop": "images/backgrounds/soggiorno.png",
+        "mobile": "images/backgrounds/soggiorno-mobile.png"
+      },
+      "dialogues": [
+        {
+          "id": 9,
+          "type": "banner",
+          "text": "LEVEL UP! presenta"
+        },
+        {
+          "id": 10,
+          "character": "Protagonista",
+          "text": "Finalmente...",
+          "type": "dialogue"
+        },
+        {
+          "id": 11,
+          "character": "Protagonista",
+          "text": "Una serata tranquilla, nessun impegno, nessun problema.",
+          "type": "dialogue"
+        },
+        {
+          "id": 12,
+          "character": "Protagonista",
+          "text": "Non potrebbe andare meglio di così.",
+          "type": "dialogue"
+        },
+        {
+          "id": 13,
+          "character": "Narratore",
+          "text": "Si sentii un forte rumore provenire dal camino",
+          "type": "dialogue"
+        },
+        {
+          "id": 14,
+          "character": "Protagonista",
+          "text": "...",
+          "type": "dialogue"
+        },
+        {
+          "id": 15,
+          "character": "Protagonista",
+          "text": "Perché l'ho detto?",
+          "type": "dialogue"
+        },
+        {
+          "id": 16,
+          "character": "Narratore",
+          "text": "Un elfo ricoperto di fuliggine esce dal camino.",
+          "type": "dialogue"
+        },
+        {
+          "id": 17,
+          "character": "Grumpo",
+          "text": "Che schifo di sistema di trasporto.",
+          "type": "dialogue"
+        },
+        {
+          "id": 18,
+          "character": "Grumpo",
+          "text": "Trecentoquarantasette anni di servizio e ancora niente ascensori.",
+          "type": "dialogue"
+        },
+        {
+          "id": 19,
+          "character": "Protagonista",
+          "text": "Scusa... chi sei?",
+          "type": "dialogue"
+        },
+        {
+          "id": 20,
+          "character": "Grumpo",
+          "text": "Grumpo. Responsabile delle risorse umane e della logistica del Polo Nord.",
+          "type": "dialogue"
+        },
+        {
+          "id": 21,
+          "character": "Protagonista",
+          "text": "Del Polo Nord?",
+          "type": "dialogue"
+        },
+        {
+          "id": 22,
+          "character": "Grumpo",
+          "text": "No guarda, di quello Sud. Sono vestito così per carnevale.",
+          "type": "dialogue"
+        },
+        {
+          "id": 23,
+          "character": "Grumpo",
+          "text": "Certo che del Polo Nord.",
+          "type": "dialogue"
+        },
+        {
+          "id": 24,
+          "character": "Grumpo",
+          "text": "Confermi di chiamarti {{p.nome}}?",
+          "type": "dialogue"
+        },
+        {
+          "id": 25,
+          "character": "Protagonista",
+          "text": "Sì...",
+          "type": "dialogue"
+        },
+        {
+          "id": 26,
+          "character": "Grumpo",
+          "text": "Perfetto. Congratulazioni per il nuovo incarico.",
+          "type": "dialogue"
+        },
+        {
+          "id": 27,
+          "character": "Protagonista",
+          "text": "Quale incarico?",
+          "type": "dialogue"
+        },
+        {
+          "id": 28,
+          "character": "Grumpo",
+          "text": "Babbo Natale.",
+          "type": "dialogue"
+        },
+        {
+          "id": 29,
+          "character": "Protagonista",
+          "text": "...",
+          "type": "dialogue"
+        },
+        {
+          "id": 30,
+          "character": "Protagonista",
+          "text": "Come, scusa?",
+          "type": "dialogue"
+        },
+        {
+          "id": 31,
+          "character": "Grumpo",
+          "text": "Il titolare è in malattia. Abbiamo bisogno di un sostituto.",
+          "type": "dialogue"
+        },
+        {
+          "id": 32,
+          "character": "Protagonista",
+          "text": "E perché proprio io?",
+          "type": "dialogue"
+        },
+        {
+          "id": 33,
+          "character": "Grumpo",
+          "text": "Abbiamo contattato tutte le persone disponibili.",
+          "type": "dialogue"
+        },
+        {
+          "id": 34,
+          "character": "Protagonista",
+          "text": "E?",
+          "type": "dialogue"
+        },
+        {
+          "id": 35,
+          "character": "Grumpo",
+          "text": "Alcune dormivano. Altre hanno finto di dormire. Una ci ha denunciati.",
+          "type": "dialogue"
+        },
+        {
+          "id": 36,
+          "character": "Grumpo",
+          "text": "Tu sei l'ultima persona ancora sveglia nella lista.",
+          "type": "dialogue"
+        },
+        {
+          "id": 37,
+          "character": "Protagonista",
+          "text": "Non potete svegliare qualcun altro?",
+          "type": "dialogue"
+        },
+        {
+          "id": 38,
+          "character": "Grumpo",
+          "text": "Abbiamo un regolamento molto severo sul rispetto del sonno.",
+          "type": "dialogue"
+        },
+        {
+          "id": 39,
+          "character": "Protagonista",
+          "text": "Ma sei appena entrato in casa mia dal camino!",
+          "type": "dialogue"
+        },
+        {
+          "id": 40,
+          "character": "Grumpo",
+          "text": "Articolo 12. Eccezioni operative.",
+          "type": "dialogue"
+        },
+        {
+          "id": 41,
+          "character": "Grumpo",
+          "text": "Allora, accetti l'incarico?",
+          "type": "question",
+          "choices": [
+            {
+              "text": "Quanto mi pagate?",
+              "next": "opzione-a"
+            },
+            {
+              "text": "Non se ne parla.",
+              "next": "opzione-b"
+            },
+            {
+              "text": "Ho bisogno di pensarci.",
+              "next": "opzione-c"
+            }
+          ]
+        }
+      ],
+      "choices": {
+        "opzione-a": [
+          {
+            "id": 382,
+            "character": "Protagonista",
+            "text": "Quanto mi pagate?",
+            "type": "dialogue"
+          },
+          {
+            "id": 383,
+            "character": "Grumpo",
+            "text": "La soddisfazione di aver salvato il Natale.",
+            "type": "dialogue"
+          },
+          {
+            "id": 384,
+            "character": "Protagonista",
+            "text": "Intendevo in soldi.",
+            "type": "dialogue"
+          },
+          {
+            "id": 385,
+            "character": "Grumpo",
+            "text": "Ah. Quelli.",
+            "type": "dialogue"
+          },
+          {
+            "id": 386,
+            "character": "Narratore",
+            "text": "Grumpo consultò la cartellina.",
+            "type": "dialogue"
+          },
+          {
+            "id": 387,
+            "character": "Grumpo",
+            "text": "È previsto un rimborso spese.",
+            "type": "dialogue"
+          },
+          {
+            "id": 388,
+            "character": "Protagonista",
+            "text": "Quanto?",
+            "type": "dialogue"
+          },
+          {
+            "id": 389,
+            "character": "Grumpo",
+            "text": "Latte e biscotti presso le abitazioni dei clienti.",
+            "type": "dialogue"
+          },
+          {
+            "id": 390,
+            "character": "Protagonista",
+            "text": "Mi stai offrendo un lavoro pagato in biscotti?",
+            "type": "dialogue"
+          },
+          {
+            "id": 391,
+            "character": "Grumpo",
+            "text": "Con possibilità di crescita professionale.",
+            "type": "dialogue"
+          },
+          {
+            "id": 392,
+            "character": "Protagonista",
+            "text": "E quale sarebbe?",
+            "type": "dialogue"
+          },
+          {
+            "id": 393,
+            "character": "Grumpo",
+            "text": "L'anno prossimo potresti consegnare ancora più regali.",
+            "type": "dialogue"
+          },
+          {
+            "id": 394,
+            "character": "Protagonista",
+            "text": "Non mi sembra molto conveniente.",
+            "type": "dialogue"
+          },
+          {
+            "id": 395,
+            "character": "Grumpo",
+            "text": "Nessuno ti ha chiesto di fare il commercialista.",
+            "type": "dialogue"
+          }
+        ],
+        "opzione-b": [
+          {
+            "id": 396,
+            "character": "Protagonista",
+            "text": "Non se ne parla.",
+            "type": "dialogue"
+          },
+          {
+            "id": 397,
+            "character": "Grumpo",
+            "text": "Capisco perfettamente.",
+            "type": "dialogue"
+          },
+          {
+            "id": 398,
+            "character": "Protagonista",
+            "text": "Davvero?",
+            "type": "dialogue"
+          },
+          {
+            "id": 399,
+            "character": "Grumpo",
+            "text": "Certamente. Rispettiamo la libertà di scelta.",
+            "type": "dialogue"
+          },
+          {
+            "id": 400,
+            "character": "Protagonista",
+            "text": "Meno male.",
+            "type": "dialogue"
+          },
+          {
+            "id": 401,
+            "character": "Narratore",
+            "text": "Grumpo consultò nuovamente la cartellina.",
+            "type": "dialogue"
+          },
+          {
+            "id": 402,
+            "character": "Grumpo",
+            "text": "Vediamo... rifiuto dell'incarico... articolo 38...",
+            "type": "dialogue"
+          },
+          {
+            "id": 403,
+            "character": "Protagonista",
+            "text": "Che stai facendo?",
+            "type": "dialogue"
+          },
+          {
+            "id": 404,
+            "character": "Grumpo",
+            "text": "Sto verificando le conseguenze.",
+            "type": "dialogue"
+          },
+          {
+            "id": 405,
+            "character": "Protagonista",
+            "text": "Quali conseguenze?",
+            "type": "dialogue"
+          },
+          {
+            "id": 406,
+            "character": "Grumpo",
+            "text": "Niente regali per nessuno. Milioni di bambini delusi. La fine del Natale.",
+            "type": "dialogue"
+          },
+          {
+            "id": 407,
+            "character": "Grumpo",
+            "text": "Ma non voglio assolutamente metterti pressione.",
+            "type": "dialogue"
+          },
+          {
+            "id": 408,
+            "character": "Protagonista",
+            "text": "Questo è ricatto emotivo!",
+            "type": "dialogue"
+          },
+          {
+            "id": 409,
+            "character": "Grumpo",
+            "text": "Noi lo chiamiamo motivazione del personale.",
+            "type": "dialogue"
+          }
+        ],
+        "opzione-c": [
+          {
+            "id": 410,
+            "character": "Protagonista",
+            "text": "Ho bisogno di pensarci.",
+            "type": "dialogue"
+          },
+          {
+            "id": 411,
+            "character": "Grumpo",
+            "text": "Certamente. Prenditi tutto il tempo necessario.",
+            "type": "dialogue"
+          },
+          {
+            "id": 412,
+            "character": "Grumpo",
+            "text": "Allora?",
+            "type": "dialogue"
+          },
+          {
+            "id": 413,
+            "character": "Protagonista",
+            "text": "Sono passati due secondi!",
+            "type": "dialogue"
+          },
+          {
+            "id": 414,
+            "character": "Grumpo",
+            "text": "Il tempo vola quando si è indecisi.",
+            "type": "dialogue"
+          },
+          {
+            "id": 415,
+            "character": "Protagonista",
+            "text": "Posso almeno dormirci sopra?",
+            "type": "dialogue"
+          },
+          {
+            "id": 416,
+            "character": "Grumpo",
+            "text": "Certo. La prossima disponibilità è il 26 dicembre.",
+            "type": "dialogue"
+          },
+          {
+            "id": 417,
+            "character": "Protagonista",
+            "text": "Ma a quel punto Natale sarà già passato!",
+            "type": "dialogue"
+          },
+          {
+            "id": 418,
+            "character": "Grumpo",
+            "text": "Vedo che hai un'ottima capacità di analisi.",
+            "type": "dialogue"
+          },
+          {
+            "id": 419,
+            "character": "Grumpo",
+            "text": "Un'altra competenza da aggiungere al tuo curriculum.",
+            "type": "dialogue"
+          },
+          {
+            "id": 420,
+            "character": "Protagonista",
+            "text": "Non ti ho nemmeno mandato il curriculum!",
+            "type": "dialogue"
+          },
+          {
+            "id": 421,
+            "character": "Grumpo",
+            "text": "Eppure il colloquio sta andando benissimo.",
+            "type": "dialogue"
+          }
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "title": "Capitolo 1: Un'offerta di lavoro indesiderata",
+      "background": {
+        "desktop": "images/backgrounds/soggiorno.png",
+        "mobile": "images/backgrounds/soggiorno-mobile.png"
+      },
+      "selectable": false,
+      "dialogues": [
+        {
+          "id": 42,
+          "character": "Grumpo",
+          "text": "Bene. Partiamo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 43,
+          "character": "Protagonista",
+          "text": "Ma io non ho accettato!",
+          "type": "dialogue"
+        },
+        {
+          "id": 44,
+          "character": "Grumpo",
+          "text": "Il silenzio vale come assenso.",
+          "type": "dialogue"
+        },
+        {
+          "id": 45,
+          "character": "Protagonista",
+          "text": "MA STO PARLANDO!",
+          "type": "dialogue"
+        },
+        {
+          "id": 46,
+          "character": "Narratore",
+          "text": "Grumpo aprii un portale magico.",
+          "type": "dialogue"
+        },
+        {
+          "id": 47,
+          "character": "Grumpo",
+          "text": "Conserva le energie. Ti serviranno.",
+          "type": "dialogue"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Capitolo 2: Emergenza al Polo Nord",
+      "background": {
+        "desktop": "images/backgrounds/camera-babbo-natale.png",
+        "mobile": "images/backgrounds/camera-babbo-natale-mobile.png"
+      },
+      "dialogues": [
+        {
+          "id": 48,
+          "character": "Narratore",
+          "text": "E così, dopo un processo di selezione estremamente professionale, {{p.nome}} arrivò al Polo Nord.",
+          "type": "dialogue"
+        },
+        {
+          "id": 49,
+          "character": "Narratore",
+          "text": "Dove finalmente scoprì la gravità della situazione.",
+          "type": "dialogue"
+        },
+        {
+          "id": 50,
+          "character": "Babbo Natale",
+          "text": "Oh... oh... oh...",
+          "type": "dialogue"
+        },
+        {
+          "id": 51,
+          "character": "Babbo Natale",
+          "text": "Ahi.",
+          "type": "dialogue"
+        },
+        {
+          "id": 52,
+          "character": "Protagonista",
+          "text": "Babbo Natale?!",
+          "type": "dialogue"
+        },
+        {
+          "id": 53,
+          "character": "Babbo Natale",
+          "text": "In persona.",
+          "type": "dialogue"
+        },
+        {
+          "id": 54,
+          "character": "Protagonista",
+          "text": "Cos'è successo?",
+          "type": "dialogue"
+        },
+        {
+          "id": 55,
+          "character": "Babbo Natale",
+          "text": "Un piccolo incidente durante le prove generali.",
+          "type": "dialogue"
+        },
+        {
+          "id": 56,
+          "character": "Grumpo",
+          "text": "Quarantasette biscotti.",
+          "type": "dialogue"
+        },
+        {
+          "id": 57,
+          "character": "Babbo Natale",
+          "text": "Non erano quarantasette.",
+          "type": "dialogue"
+        },
+        {
+          "id": 58,
+          "character": "Grumpo",
+          "text": "Quarantasette biscotti e quarantasette bicchieri di latte.",
+          "type": "dialogue"
+        },
+        {
+          "id": 59,
+          "character": "Babbo Natale",
+          "text": "Erano piccoli.",
+          "type": "dialogue"
+        },
+        {
+          "id": 60,
+          "character": "Grumpo",
+          "text": "I biscotti o i bicchieri?",
+          "type": "dialogue"
+        },
+        {
+          "id": 61,
+          "character": "Babbo Natale",
+          "text": "...",
+          "type": "dialogue"
+        },
+        {
+          "id": 62,
+          "character": "Babbo Natale",
+          "text": "Non importa.",
+          "type": "dialogue"
+        },
+        {
+          "id": 63,
+          "character": "Protagonista",
+          "text": "Quindi il Natale rischia di saltare per un'indigestione?",
+          "type": "dialogue"
+        },
+        {
+          "id": 64,
+          "character": "Babbo Natale",
+          "text": "Preferisco definirla una complicazione professionale.",
+          "type": "dialogue"
+        },
+        {
+          "id": 65,
+          "character": "Grumpo",
+          "text": "Io la definirei selezione naturale.",
+          "type": "dialogue"
+        },
+        {
+          "id": 66,
+          "character": "Babbo Natale",
+          "text": "Grumpo!",
+          "type": "dialogue"
+        },
+        {
+          "id": 67,
+          "character": "Grumpo",
+          "text": "Mi scusi, capo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 68,
+          "character": "Babbo Natale",
+          "text": "{{p.nome}}, il destino del Natale è nelle tue mani.",
+          "type": "dialogue"
+        },
+        {
+          "id": 69,
+          "character": "Protagonista",
+          "text": "Non so nemmeno come funziona una slitta.",
+          "type": "dialogue"
+        },
+        {
+          "id": 70,
+          "character": "Babbo Natale",
+          "text": "Nessun problema! Avrai a disposizione i miei migliori collaboratori.",
+          "type": "dialogue"
+        },
+        {
+          "id": 71,
+          "character": "Grumpo",
+          "text": "Quelli disponibili.",
+          "type": "dialogue"
+        },
+        {
+          "id": 72,
+          "character": "Babbo Natale",
+          "text": "I miei migliori collaboratori disponibili.",
+          "type": "dialogue"
+        },
+        {
+          "id": 73,
+          "character": "Grumpo",
+          "text": "Quelli che non sono in ferie.",
+          "type": "dialogue"
+        },
+        {
+          "id": 74,
+          "character": "Babbo Natale",
+          "text": "Grumpo!",
+          "type": "dialogue"
+        },
+        {
+          "id": 75,
+          "character": "Protagonista",
+          "text": "Inizio ad avere qualche preoccupazione.",
+          "type": "dialogue"
+        },
+        {
+          "id": 76,
+          "character": "Babbo Natale",
+          "text": "Non temere. Quando tutto sembrerà perduto, ricorda che la vera magia del Natale risiede nel...",
+          "type": "dialogue"
+        },
+        {
+          "id": 77,
+          "character": "Narratore",
+          "text": "Babbo Natale si addormentó.",
+          "type": "dialogue"
+        },
+        {
+          "id": 78,
+          "character": "Protagonista",
+          "text": "Nel?",
+          "type": "dialogue"
+        },
+        {
+          "id": 79,
+          "character": "Grumpo",
+          "text": "Lo fa spesso.",
+          "type": "dialogue"
+        },
+        {
+          "id": 80,
+          "character": "Protagonista",
+          "text": "Ma nel cosa?",
+          "type": "dialogue"
+        },
+        {
+          "id": 81,
+          "character": "Grumpo",
+          "text": "Non lo sappiamo. Sono anni che aspettiamo la fine della frase.",
+          "type": "dialogue"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Capitolo 3: Una squadra di professionisti",
+      "background": {
+        "desktop": "images/backgrounds/officina-babbo-natale.png",
+        "mobile": "images/backgrounds/officina-babbo-natale-mobile.png"
+      },
+      "dialogues": [
+        {
+          "id": 82,
+          "character": "Grumpo",
+          "text": "Ti presento la squadra.",
+          "type": "dialogue"
+        },
+        {
+          "id": 83,
+          "character": "Grumpo",
+          "text": "Bussola, responsabile della navigazione.",
+          "type": "dialogue"
+        },
+        {
+          "id": 84,
+          "character": "Narratore",
+          "text": "Bussola, sarebbe anche un ottima navigatrice se non fosse per il suo pessimo senso dell'orientamento.",
+          "type": "dialogue"
+        },
+        {
+          "id": 85,
+          "character": "Bussola",
+          "text": "Benvenuti al Polo Sud!",
+          "type": "dialogue"
+        },
+        {
+          "id": 86,
+          "character": "Grumpo",
+          "text": "Nord.",
+          "type": "dialogue"
+        },
+        {
+          "id": 87,
+          "character": "Bussola",
+          "text": "Dipende da dove guardi.",
+          "type": "dialogue"
+        },
+        {
+          "id": 88,
+          "character": "Protagonista",
+          "text": "Sei tu che dovrai guidarci?",
+          "type": "dialogue"
+        },
+        {
+          "id": 89,
+          "character": "Bussola",
+          "text": "Certamente! Ho un senso dell'orientamento innato.",
+          "type": "dialogue"
+        },
+        {
+          "id": 90,
+          "character": "Grumpo",
+          "text": "Ieri si è persa in bagno.",
+          "type": "dialogue"
+        },
+        {
+          "id": 91,
+          "character": "Bussola",
+          "text": "Avevano spostato lo specchio.",
+          "type": "dialogue"
+        },
+        {
+          "id": 92,
+          "character": "Grumpo",
+          "text": "Non avevano spostato niente.",
+          "type": "dialogue"
+        },
+        {
+          "id": 93,
+          "character": "Bussola",
+          "text": "Allora è ancora più misterioso.",
+          "type": "dialogue"
+        },
+        {
+          "id": 94,
+          "character": "Protagonista",
+          "text": "Non avete un navigatore satellitare?",
+          "type": "dialogue"
+        },
+        {
+          "id": 95,
+          "character": "Bussola",
+          "text": "Non mi serve. Mi oriento con le stelle.",
+          "type": "dialogue"
+        },
+        {
+          "id": 96,
+          "character": "Grumpo",
+          "text": "L'ultima volta ha seguito un aereo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 97,
+          "character": "Bussola",
+          "text": "Era una stella molto veloce.",
+          "type": "dialogue"
+        },
+        {
+          "id": 98,
+          "text": "Entra Fiocco.",
+          "type": "dialogue"
+        },
+        {
+          "id": 99,
+          "character": "Fiocco",
+          "text": "Ciao! Piacere, sono Fiocco!",
+          "type": "dialogue"
+        },
+        {
+          "id": 100,
+          "character": "Protagonista",
+          "text": "Piacere, {{p.nome}}.",
+          "type": "dialogue"
+        },
+        {
+          "id": 101,
+          "character": "Grumpo",
+          "text": "Fiocco è il nostro esperto di magia natalizia.",
+          "type": "dialogue"
+        },
+        {
+          "id": 102,
+          "character": "Fiocco",
+          "text": "Esatto! Mi occupo della manutenzione della slitta, degli incantesimi e del tempo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 103,
+          "character": "Protagonista",
+          "text": "Del tempo?",
+          "type": "dialogue"
+        },
+        {
+          "id": 104,
+          "character": "Fiocco",
+          "text": "Certo! Come pensi che Babbo Natale riesca a consegnare tutti i regali in una sola notte?",
+          "type": "dialogue"
+        },
+        {
+          "id": 105,
+          "character": "Protagonista",
+          "text": "Non ci ho mai pensato.",
+          "type": "dialogue"
+        },
+        {
+          "id": 106,
+          "character": "Fiocco",
+          "text": "Grazie al Cronostella!",
+          "type": "dialogue"
+        },
+        {
+          "id": 107,
+          "item": "cronostella",
+          "text": "il Cronostella.",
+          "type": "dialogue"
+        },
+        {
+          "id": 108,
+          "character": "Fiocco",
+          "text": "Questo dispositivo rallenta il tempo nel resto del mondo, permettendoci di viaggiare per ore mentre per tutti gli altri passano soltanto pochi secondi.",
+          "type": "dialogue"
+        },
+        {
+          "id": 109,
+          "character": "Protagonista",
+          "text": "Finalmente qualcosa di utile.",
+          "type": "dialogue"
+        },
+        {
+          "id": 110,
+          "character": "Fiocco",
+          "text": "L'importante è non premere il pulsante rosso.",
+          "type": "dialogue"
+        },
+        {
+          "id": 111,
+          "character": "Protagonista",
+          "text": "Perché?",
+          "type": "dialogue"
+        },
+        {
+          "id": 112,
+          "character": "Fiocco",
+          "text": "Perché bloccherebbe completamente il tempo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 113,
+          "character": "Protagonista",
+          "text": "E come si sblocca?",
+          "type": "dialogue"
+        },
+        {
+          "id": 114,
+          "character": "Fiocco",
+          "text": "Con una procedura che conosco soltanto io.",
+          "type": "dialogue"
+        },
+        {
+          "id": 115,
+          "character": "Fiocco",
+          "text": "Comunque, piacere! Sono Fiocco!",
+          "type": "dialogue"
+        },
+        {
+          "id": 116,
+          "character": "Protagonista",
+          "text": "...",
+          "type": "dialogue"
+        },
+        {
+          "id": 117,
+          "character": "Protagonista",
+          "text": "Siamo spacciati.",
+          "type": "dialogue"
+        },
+        {
+          "id": 118,
+          "character": "Grumpo",
+          "text": "Ottimo. Vedo che hai già compreso la situazione.",
+          "type": "dialogue"
+        },
+        {
+          "id": 119,
+          "item": "manuale",
+          "text": "Fiocco consegna un manuale a Grumpo: il manuale del Cronostella.",
+          "type": "dialogue"
+        },
+        {
+          "id": 120,
+          "character": "Fiocco",
+          "text": "Tieni questo. È il manuale del Cronostella. Nel caso dovessi dimenticare qualcosa.",
+          "type": "dialogue"
+        },
+        {
+          "id": 121,
+          "character": "Grumpo",
+          "text": "Finalmente un'idea intelligente.",
+          "type": "dialogue"
+        },
+        {
+          "id": 122,
+          "character": "Narratore",
+          "text": "Grumpo appoggió il manuale su una cassa.",
+          "type": "dialogue"
+        },
+        {
+          "id": 123,
+          "character": "Grumpo",
+          "text": "Bene. Partiamo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 124,
+          "character": "Bussola",
+          "text": "Tutti a bordo! Conosco una scorciatoia!",
+          "type": "dialogue"
+        },
+        {
+          "id": 125,
+          "character": "Grumpo",
+          "text": "Non siamo ancora partiti.",
+          "type": "dialogue"
+        },
+        {
+          "id": 126,
+          "character": "Bussola",
+          "text": "Appunto. Siamo già in vantaggio.",
+          "type": "dialogue"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Capitolo 4: Il giro del mondo in troppi minuti",
+      "background": {
+        "desktop": "images/backgrounds/volo-notturno.png",
+        "mobile": "images/backgrounds/volo-notturno-mobile.png"
+      },
+      "dialogues": [
+        {
+          "id": 127,
+          "character": "Narratore",
+          "text": "La squadra partì finalmente per la sua missione.",
+          "type": "dialogue"
+        },
+        {
+          "id": 128,
+          "character": "Narratore",
+          "text": "La prima destinazione era la Norvegia.",
+          "type": "dialogue"
+        },
+        {
+          "id": 129,
+          "character": "Narratore",
+          "text": "O almeno, avrebbe dovuto esserlo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 130,
+          "character": "Protagonista",
+          "text": "Bussola?",
+          "type": "dialogue"
+        },
+        {
+          "id": 131,
+          "character": "Bussola",
+          "text": "Dimmi.",
+          "type": "dialogue"
+        },
+        {
+          "id": 132,
+          "character": "Protagonista",
+          "text": "Perché ci sono delle piramidi?",
+          "type": "dialogue"
+        },
+        {
+          "id": 133,
+          "character": "Bussola",
+          "text": "Architettura norvegese.",
+          "type": "dialogue"
+        },
+        {
+          "id": 134,
+          "character": "Grumpo",
+          "text": "Siamo in Egitto.",
+          "type": "dialogue"
+        },
+        {
+          "id": 135,
+          "character": "Bussola",
+          "text": "Impossibile.",
+          "type": "dialogue"
+        },
+        {
+          "id": 136,
+          "character": "Grumpo",
+          "text": "C'è la Sfinge.",
+          "type": "dialogue"
+        },
+        {
+          "id": 137,
+          "character": "Bussola",
+          "text": "Una coincidenza.",
+          "type": "dialogue"
+        },
+        {
+          "id": 138,
+          "character": "Protagonista",
+          "text": "Non c'è nemmeno la neve.",
+          "type": "dialogue"
+        },
+        {
+          "id": 139,
+          "character": "Bussola",
+          "text": "Cambiamento climatico.",
+          "type": "dialogue"
+        },
+        {
+          "id": 140,
+          "character": "Grumpo",
+          "text": "Dammi quella mappa.",
+          "type": "dialogue"
+        },
+        {
+          "id": 141,
+          "character": "Grumpo",
+          "text": "La stai tenendo al contrario.",
+          "type": "dialogue"
+        },
+        {
+          "id": 142,
+          "character": "Bussola",
+          "text": "Ah.",
+          "type": "dialogue"
+        },
+        {
+          "id": 143,
+          "character": "Bussola",
+          "text": "Ecco perché sembrava tutto in salita.",
+          "type": "dialogue"
+        },
+        {
+          "id": 144,
+          "character": "Fiocco",
+          "text": "Che bel posto! Siamo in vacanza?",
+          "type": "dialogue"
+        },
+        {
+          "id": 145,
+          "character": "Grumpo",
+          "text": "NO!",
+          "type": "dialogue"
+        },
+        {
+          "id": 146,
+          "character": "Fiocco",
+          "text": "Peccato.",
+          "type": "dialogue"
+        },
+        {
+          "id": 147,
+          "character": "Fiocco",
+          "text": "Comunque qui fa un po' caldo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 148,
+          "text": "Una goccia d'acqua cade da Fiocco.",
+          "type": "dialogue"
+        },
+        {
+          "id": 149,
+          "character": "Fiocco",
+          "text": "Oh. Sto perdendo peso.",
+          "type": "dialogue"
+        },
+        {
+          "id": 150,
+          "character": "Protagonista",
+          "text": "Dobbiamo ripartire.",
+          "type": "dialogue"
+        },
+        {
+          "id": 151,
+          "character": "Bussola",
+          "text": "Tranquilli, conosco una scorciatoia!",
+          "type": "dialogue"
+        },
+        {
+          "id": 152,
+          "character": "Protagonista",
+          "text": "NO! ti prego",
+          "type": "dialogue"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Capitolo 4: Il giro del mondo in troppi minuti",
+      "background": {
+        "desktop": "images/backgrounds/villaggio-natalizio.png",
+        "mobile": "images/backgrounds/villaggio-natalizio-mobile.png"
+      },
+      "selectable": false,
+      "dialogues": [
+        {
+          "id": 153,
+          "character": "Grumpo",
+          "text": "Prima consegna.",
+          "type": "dialogue"
+        },
+        {
+          "id": 154,
+          "character": "Protagonista",
+          "text": "Perfetto. Come entriamo?",
+          "type": "dialogue"
+        },
+        {
+          "id": 155,
+          "character": "Grumpo",
+          "text": "Dal camino.",
+          "type": "dialogue"
+        },
+        {
+          "id": 156,
+          "character": "Protagonista",
+          "text": "Ma è minuscolo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 157,
+          "character": "Grumpo",
+          "text": "È la tradizione.",
+          "type": "dialogue"
+        },
+        {
+          "id": 158,
+          "character": "Protagonista",
+          "text": "E la porta?",
+          "type": "dialogue"
+        },
+        {
+          "id": 159,
+          "character": "Grumpo",
+          "text": "Non è la tradizione.",
+          "type": "dialogue"
+        },
+        {
+          "id": 160,
+          "character": "Protagonista",
+          "text": "Le finestre?",
+          "type": "dialogue"
+        },
+        {
+          "id": 161,
+          "character": "Grumpo",
+          "text": "Non sono la tradizione.",
+          "type": "dialogue"
+        },
+        {
+          "id": 162,
+          "character": "Protagonista",
+          "text": "Il campanello?",
+          "type": "dialogue"
+        },
+        {
+          "id": 163,
+          "character": "Narratore",
+          "text": "🔔 Si sentí il rumore di un campanello.",
+          "type": "dialogue"
+        },
+        {
+          "id": 164,
+          "character": "Fiocco",
+          "text": "Fatto!",
+          "type": "dialogue"
+        },
+        {
+          "id": 165,
+          "character": "Grumpo",
+          "text": "FIOCCO!",
+          "type": "dialogue"
+        },
+        {
+          "id": 166,
+          "character": "Fiocco",
+          "text": "Cosa?",
+          "type": "dialogue"
+        },
+        {
+          "id": 167,
+          "character": "Grumpo",
+          "text": "Le consegne devono essere segrete!",
+          "type": "dialogue"
+        },
+        {
+          "id": 168,
+          "character": "Fiocco",
+          "text": "Ah, giusto.",
+          "type": "dialogue"
+        },
+        {
+          "id": 169,
+          "character": "Narratore",
+          "text": "🔔 Si sentí nuovamente il campanello.",
+          "type": "dialogue"
+        },
+        {
+          "id": 170,
+          "character": "Fiocco",
+          "text": "Scusate, era per avvisarli che è un segreto.",
+          "type": "dialogue"
+        },
+        {
+          "id": 171,
+          "character": "Protagonista",
+          "text": "Andrà tutto benissimo...",
+          "type": "dialogue"
+        },
+        {
+          "id": 172,
+          "character": "Narratore",
+          "text": "🐕 Si sentí un cane abbaiare all'interno della casa.",
+          "type": "dialogue"
+        },
+        {
+          "id": 173,
+          "character": "Grumpo",
+          "text": "Via, via, via!",
+          "type": "dialogue"
+        },
+        {
+          "id": 174,
+          "character": "Narratore",
+          "text": "Contro ogni previsione, il primo regalo venne consegnato.",
+          "type": "dialogue"
+        },
+        {
+          "id": 175,
+          "character": "Narratore",
+          "text": "Nessuno sa esattamente come.",
+          "type": "dialogue"
+        },
+        {
+          "id": 176,
+          "character": "Narratore",
+          "text": "E forse è meglio così.",
+          "type": "dialogue"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Capitolo 4: Il giro del mondo in troppi minuti",
+      "background": {
+        "desktop": "images/backgrounds/salotto-biscotti.png",
+        "mobile": "images/backgrounds/salotto-biscotti-mobile.png"
+      },
+      "selectable": false,
+      "dialogues": [
+        {
+          "id": 177,
+          "character": "Protagonista",
+          "text": "Guarda, hanno lasciato dei biscotti per Babbo Natale.",
+          "type": "dialogue"
+        },
+        {
+          "id": 178,
+          "character": "Grumpo",
+          "text": "Non toccarli.",
+          "type": "dialogue"
+        },
+        {
+          "id": 179,
+          "character": "Protagonista",
+          "text": "Nemmeno uno?",
+          "type": "dialogue"
+        },
+        {
+          "id": 180,
+          "character": "Grumpo",
+          "text": "È esattamente così che siamo finiti in questa situazione.",
+          "type": "dialogue"
+        },
+        {
+          "id": 181,
+          "character": "Bussola",
+          "text": "Io ne prenderei uno.",
+          "type": "dialogue"
+        },
+        {
+          "id": 182,
+          "character": "Grumpo",
+          "text": "Tu mangi carote.",
+          "type": "dialogue"
+        },
+        {
+          "id": 183,
+          "character": "Bussola",
+          "text": "Non voglio essere definita dagli stereotipi della mia specie.",
+          "type": "dialogue"
+        },
+        {
+          "id": 184,
+          "character": "Fiocco",
+          "text": "Io posso mangiarli?",
+          "type": "dialogue"
+        },
+        {
+          "id": 185,
+          "character": "Protagonista",
+          "text": "Sei un pupazzo di neve.",
+          "type": "dialogue"
+        },
+        {
+          "id": 186,
+          "character": "Fiocco",
+          "text": "Giusto.",
+          "type": "dialogue"
+        },
+        {
+          "id": 187,
+          "character": "Fiocco",
+          "text": "Mi dimentico sempre.",
+          "type": "dialogue"
+        },
+        {
+          "id": 188,
+          "character": "Grumpo",
+          "text": "Allora, cosa facciamo con i biscotti?",
+          "type": "question",
+          "choices": [
+            {
+              "text": "Ne mangio soltanto uno.",
+              "next": "opzione-a"
+            },
+            {
+              "text": "Non voglio fare la fine di Babbo Natale.",
+              "next": "opzione-b"
+            },
+            {
+              "text": "Portiamoli a Babbo Natale.",
+              "next": "opzione-c"
+            }
+          ]
+        }
+      ],
+      "choices": {
+        "opzione-a": [
+          {
+            "id": 422,
+            "character": "Protagonista",
+            "text": "Ne mangio soltanto uno.",
+            "type": "dialogue"
+          },
+          {
+            "id": 423,
+            "character": "Grumpo",
+            "text": "Sono esattamente le ultime parole di Babbo Natale prima del ricovero.",
+            "type": "dialogue"
+          },
+          {
+            "id": 424,
+            "character": "Narratore",
+            "text": "Si sentì il suono di un biscotto sgranocchiato.",
+            "type": "dialogue"
+          },
+          {
+            "id": 425,
+            "character": "Protagonista",
+            "text": "Mmm... buonissimo!",
+            "type": "dialogue"
+          },
+          {
+            "id": 426,
+            "character": "Bussola",
+            "text": "Posso assaggiarlo anch'io?",
+            "type": "dialogue"
+          },
+          {
+            "id": 427,
+            "character": "Grumpo",
+            "text": "No.",
+            "type": "dialogue"
+          },
+          {
+            "id": 428,
+            "character": "Bussola",
+            "text": "Neanche un pezzettino?",
+            "type": "dialogue"
+          },
+          {
+            "id": 429,
+            "character": "Grumpo",
+            "text": "No.",
+            "type": "dialogue"
+          },
+          {
+            "id": 430,
+            "character": "Fiocco",
+            "text": "Posso assaggiarlo io?",
+            "type": "dialogue"
+          },
+          {
+            "id": 431,
+            "character": "Grumpo",
+            "text": "NON HAI UN APPARATO DIGERENTE!",
+            "type": "dialogue"
+          },
+          {
+            "id": 432,
+            "character": "Fiocco",
+            "text": "Che caratteraccio.",
+            "type": "dialogue"
+          },
+          {
+            "id": 433,
+            "character": "Protagonista",
+            "text": "Quasi quasi ne prenderei un altro.",
+            "type": "dialogue"
+          },
+          {
+            "id": 434,
+            "character": "Narratore",
+            "text": "Grumpo tirò fuori la cartellina.",
+            "type": "dialogue"
+          },
+          {
+            "id": 435,
+            "character": "Grumpo",
+            "text": "Devo già compilare il modulo per cercare un altro sostituto?",
+            "type": "dialogue"
+          },
+          {
+            "id": 436,
+            "character": "Protagonista",
+            "text": "Va bene, ho finito.",
+            "type": "dialogue"
+          }
+        ],
+        "opzione-b": [
+          {
+            "id": 437,
+            "character": "Protagonista",
+            "text": "Non voglio fare la fine di Babbo Natale.",
+            "type": "dialogue"
+          },
+          {
+            "id": 438,
+            "character": "Grumpo",
+            "text": "Finalmente qualcuno con un minimo di buon senso.",
+            "type": "dialogue"
+          },
+          {
+            "id": 439,
+            "character": "Bussola",
+            "text": "Quindi possiamo mangiarli noi?",
+            "type": "dialogue"
+          },
+          {
+            "id": 440,
+            "character": "Grumpo",
+            "text": "No.",
+            "type": "dialogue"
+          },
+          {
+            "id": 441,
+            "character": "Bussola",
+            "text": "Peccato. Avevo già individuato quello più grande.",
+            "type": "dialogue"
+          },
+          {
+            "id": 442,
+            "character": "Fiocco",
+            "text": "Tranquilli, li tengo d'occhio io.",
+            "type": "dialogue"
+          },
+          {
+            "id": 443,
+            "character": "Fiocco",
+            "text": "Ragazzi, qualcuno ha lasciato dei biscotti!",
+            "type": "dialogue"
+          },
+          {
+            "id": 444,
+            "character": "Grumpo",
+            "text": "Lo sappiamo.",
+            "type": "dialogue"
+          },
+          {
+            "id": 445,
+            "character": "Fiocco",
+            "text": "Che gentili! Possiamo mangiarli?",
+            "type": "dialogue"
+          },
+          {
+            "id": 446,
+            "character": "Protagonista",
+            "text": "No, Fiocco.",
+            "type": "dialogue"
+          },
+          {
+            "id": 447,
+            "character": "Fiocco",
+            "text": "Ah, va bene.",
+            "type": "dialogue"
+          },
+          {
+            "id": 448,
+            "character": "Fiocco",
+            "text": "Ragazzi, qualcuno ha lasciato dei...",
+            "type": "dialogue"
+          },
+          {
+            "id": 449,
+            "character": "Grumpo",
+            "text": "ANDIAMOCENE!",
+            "type": "dialogue"
+          }
+        ],
+        "opzione-c": [
+          {
+            "id": 450,
+            "character": "Protagonista",
+            "text": "Portiamoli a Babbo Natale.",
+            "type": "dialogue"
+          },
+          {
+            "id": 451,
+            "character": "Grumpo",
+            "text": "Vuoi eliminare definitivamente il titolare?",
+            "type": "dialogue"
+          },
+          {
+            "id": 452,
+            "character": "Protagonista",
+            "text": "No! Era un pensiero carino.",
+            "type": "dialogue"
+          },
+          {
+            "id": 453,
+            "character": "Grumpo",
+            "text": "Anche i primi quarantasette lo erano.",
+            "type": "dialogue"
+          },
+          {
+            "id": 454,
+            "character": "Bussola",
+            "text": "Potremmo lasciarglieli per quando starà meglio.",
+            "type": "dialogue"
+          },
+          {
+            "id": 455,
+            "character": "Grumpo",
+            "text": "L'anno scorso abbiamo dovuto nascondergli i biscotti in una cassaforte.",
+            "type": "dialogue"
+          },
+          {
+            "id": 456,
+            "character": "Protagonista",
+            "text": "E ha funzionato?",
+            "type": "dialogue"
+          },
+          {
+            "id": 457,
+            "character": "Grumpo",
+            "text": "Ha imparato ad aprire le casseforti.",
+            "type": "dialogue"
+          },
+          {
+            "id": 458,
+            "character": "Fiocco",
+            "text": "Che talento!",
+            "type": "dialogue"
+          },
+          {
+            "id": 459,
+            "character": "Protagonista",
+            "text": "Forse dovremmo lasciarli qui.",
+            "type": "dialogue"
+          },
+          {
+            "id": 460,
+            "character": "Grumpo",
+            "text": "Per il bene del Natale.",
+            "type": "dialogue"
+          },
+          {
+            "id": 461,
+            "character": "Fiocco",
+            "text": "E di Babbo Natale!",
+            "type": "dialogue"
+          },
+          {
+            "id": 462,
+            "character": "Grumpo",
+            "text": "Soprattutto del suo stomaco.",
+            "type": "dialogue"
+          }
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "title": "Capitolo 4: Il giro del mondo in troppi minuti",
+      "background": {
+        "desktop": "images/backgrounds/salotto-biscotti.png",
+        "mobile": "images/backgrounds/salotto-biscotti-mobile.png"
+      },
+      "selectable": false,
+      "dialogues": [
+        {
+          "id": 189,
+          "character": "Bussola",
+          "text": "Ragazzi, dobbiamo sbrigarci.",
+          "type": "dialogue"
+        },
+        {
+          "id": 190,
+          "character": "Protagonista",
+          "text": "Sai già dove andare?",
+          "type": "dialogue"
+        },
+        {
+          "id": 191,
+          "character": "Bussola",
+          "text": "No, ma volevo partecipare alla conversazione.",
+          "type": "dialogue"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Capitolo 5: Quasi una vittoria",
+      "background": {
+        "desktop": "images/backgrounds/volo-notturno.png",
+        "mobile": "images/backgrounds/volo-notturno-mobile.png"
+      },
+      "dialogues": [
+        {
+          "id": 192,
+          "character": "Narratore",
+          "text": "Le ore passarono.",
+          "type": "dialogue"
+        },
+        {
+          "id": 193,
+          "character": "Narratore",
+          "text": "E tra camini troppo stretti, indirizzi sbagliati e qualche denuncia per disturbo della quiete pubblica, accadde qualcosa di incredibile.",
+          "type": "dialogue"
+        },
+        {
+          "id": 194,
+          "character": "Narratore",
+          "text": "La squadra iniziò a funzionare.",
+          "type": "dialogue"
+        },
+        {
+          "id": 195,
+          "character": "Narratore",
+          "text": "Più o meno.",
+          "type": "dialogue"
+        },
+        {
+          "id": 196,
+          "type": "checklist",
+          "title": "Missione: Salvare il Natale",
+          "items": [
+            {
+              "text": "99,9% dei regali consegnati"
+            },
+            {
+              "text": "1 regalo rimanente"
+            }
+          ]
+        },
+        {
+          "id": 197,
+          "character": "Protagonista",
+          "text": "Non ci credo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 198,
+          "character": "Protagonista",
+          "text": "Manca soltanto un regalo!",
+          "type": "dialogue"
+        },
+        {
+          "id": 199,
+          "character": "Bussola",
+          "text": "Ve l'avevo detto che eravamo una grande squadra.",
+          "type": "dialogue"
+        },
+        {
+          "id": 200,
+          "character": "Grumpo",
+          "text": "Abbiamo attraversato l'equatore sei volte.",
+          "type": "dialogue"
+        },
+        {
+          "id": 201,
+          "character": "Bussola",
+          "text": "Eppure siamo ancora qui.",
+          "type": "dialogue"
+        },
+        {
+          "id": 202,
+          "character": "Fiocco",
+          "text": "Abbiamo quasi finito cosa?",
+          "type": "dialogue"
+        },
+        {
+          "id": 203,
+          "character": "Protagonista",
+          "text": "Di consegnare i regali.",
+          "type": "dialogue"
+        },
+        {
+          "id": 204,
+          "character": "Fiocco",
+          "text": "Ah! Bravi noi!",
+          "type": "dialogue"
+        },
+        {
+          "id": 205,
+          "character": "Grumpo",
+          "text": "Devo ammetterlo, {{p.nome}}.",
+          "type": "dialogue"
+        },
+        {
+          "id": 206,
+          "character": "Grumpo",
+          "text": "Pensavo che avresti combinato molti più disastri.",
+          "type": "dialogue"
+        },
+        {
+          "id": 207,
+          "character": "Protagonista",
+          "text": "Grazie?",
+          "type": "dialogue"
+        },
+        {
+          "id": 208,
+          "character": "Grumpo",
+          "text": "È il complimento più bello che abbia fatto negli ultimi due secoli.",
+          "type": "dialogue"
+        },
+        {
+          "id": 209,
+          "character": "Narratore",
+          "text": "Grumpo accennó un sorriso.",
+          "type": "dialogue"
+        },
+        {
+          "id": 210,
+          "character": "Bussola",
+          "text": "Aspettate! Grumpo sta sorridendo!",
+          "type": "dialogue"
+        },
+        {
+          "id": 211,
+          "character": "Grumpo",
+          "text": "No.",
+          "type": "dialogue"
+        },
+        {
+          "id": 212,
+          "character": "Bussola",
+          "text": "L'ho visto!",
+          "type": "dialogue"
+        },
+        {
+          "id": 213,
+          "character": "Grumpo",
+          "text": "Era un crampo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 214,
+          "character": "Protagonista",
+          "text": "Forza. Consegniamo l'ultimo regalo e torniamo a casa.",
+          "type": "dialogue"
+        },
+        {
+          "id": 215,
+          "character": "Fiocco",
+          "text": "Ottima idea!",
+          "type": "dialogue"
+        },
+        {
+          "id": 216,
+          "character": "Fiocco",
+          "text": "Aspettate, cosa fa questo pulsante rosso?",
+          "type": "dialogue"
+        },
+        {
+          "id": 217,
+          "character": "Protagonista",
+          "text": "Fiocco, no!",
+          "type": "dialogue"
+        },
+        {
+          "id": 218,
+          "item": "cronostella",
+          "text": "🔘 Suono di un pulsante.",
+          "type": "dialogue"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Capitolo 6: Il Natale si è fermato",
+      "background": {
+        "desktop": "images/backgrounds/volo-notturno.png",
+        "mobile": "images/backgrounds/volo-notturno-mobile.png"
+      },
+      "dialogues": [
+        {
+          "id": 219,
+          "character": "Protagonista",
+          "text": "Cos'è successo?",
+          "type": "dialogue"
+        },
+        {
+          "id": 220,
+          "character": "Bussola",
+          "text": "Non riesco a muovere la slitta!",
+          "type": "dialogue"
+        },
+        {
+          "id": 221,
+          "character": "Grumpo",
+          "text": "Fiocco...",
+          "type": "dialogue"
+        },
+        {
+          "id": 222,
+          "character": "Fiocco",
+          "text": "Dimmi!",
+          "type": "dialogue"
+        },
+        {
+          "id": 223,
+          "character": "Grumpo",
+          "text": "Hai premuto il pulsante rosso?",
+          "type": "dialogue"
+        },
+        {
+          "id": 224,
+          "character": "Fiocco",
+          "text": "Quale pulsante rosso?",
+          "type": "dialogue"
+        },
+        {
+          "id": 225,
+          "character": "Grumpo",
+          "text": "QUELLO CHE HAI APPENA PREMUTO!",
+          "type": "dialogue"
+        },
+        {
+          "id": 226,
+          "character": "Fiocco",
+          "text": "Ah, sì!",
+          "type": "dialogue"
+        },
+        {
+          "id": 227,
+          "character": "Fiocco",
+          "text": "Mi chiedevo a cosa servisse.",
+          "type": "dialogue"
+        },
+        {
+          "id": 228,
+          "character": "Protagonista",
+          "text": "Ce l'hai spiegato tu!",
+          "type": "dialogue"
+        },
+        {
+          "id": 229,
+          "character": "Fiocco",
+          "text": "Davvero? Che preparazione!",
+          "type": "dialogue"
+        },
+        {
+          "id": 230,
+          "character": "Grumpo",
+          "text": "Hai bloccato il tempo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 231,
+          "character": "Fiocco",
+          "text": "Accidenti.",
+          "type": "dialogue"
+        },
+        {
+          "id": 232,
+          "character": "Protagonista",
+          "text": "Ma noi perché riusciamo ancora a muoverci?",
+          "type": "dialogue"
+        },
+        {
+          "id": 233,
+          "character": "Fiocco",
+          "text": "Il Cronostella protegge chi si trova nelle vicinanze.",
+          "type": "dialogue"
+        },
+        {
+          "id": 234,
+          "character": "Protagonista",
+          "text": "E perché la slitta non funziona?",
+          "type": "dialogue"
+        },
+        {
+          "id": 235,
+          "character": "Fiocco",
+          "text": "Perché utilizza la stessa energia magica del Cronostella.",
+          "type": "dialogue"
+        },
+        {
+          "id": 236,
+          "character": "Grumpo",
+          "text": "Quindi siamo bloccati qui.",
+          "type": "dialogue"
+        },
+        {
+          "id": 237,
+          "character": "Fiocco",
+          "text": "Esattamente!",
+          "type": "dialogue"
+        },
+        {
+          "id": 238,
+          "character": "Fiocco",
+          "text": "Perché, dove dovevamo andare?",
+          "type": "dialogue"
+        },
+        {
+          "id": 239,
+          "character": "Protagonista",
+          "text": "Grumpo?",
+          "type": "dialogue"
+        },
+        {
+          "id": 240,
+          "character": "Grumpo",
+          "text": "Sto contando fino a dieci.",
+          "type": "dialogue"
+        },
+        {
+          "id": 241,
+          "character": "Protagonista",
+          "text": "Funziona?",
+          "type": "dialogue"
+        },
+        {
+          "id": 242,
+          "character": "Grumpo",
+          "text": "Sono arrivato a quattrocentoventisette.",
+          "type": "dialogue"
+        },
+        {
+          "id": 243,
+          "character": "Bussola",
+          "text": "Potremmo proseguire a piedi.",
+          "type": "dialogue"
+        },
+        {
+          "id": 244,
+          "character": "Grumpo",
+          "text": "Non sappiamo nemmeno dove dobbiamo andare.",
+          "type": "dialogue"
+        },
+        {
+          "id": 245,
+          "character": "Protagonista",
+          "text": "Controlliamo l'ultimo pacco.",
+          "type": "dialogue"
+        },
+        {
+          "id": 246,
+          "item": "regalo",
+          "text": "Il regalo porta un’etichetta: «Ultimo regalo da consegnare».",
+          "type": "dialogue"
+        },
+        {
+          "id": 247,
+          "character": "Protagonista",
+          "text": "...",
+          "type": "dialogue"
+        },
+        {
+          "id": 248,
+          "character": "Protagonista",
+          "text": "È il mio regalo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 249,
+          "character": "Bussola",
+          "text": "Che coincidenza!",
+          "type": "dialogue"
+        },
+        {
+          "id": 250,
+          "character": "Grumpo",
+          "text": "Tecnicamente no. Tutti ricevono un regalo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 251,
+          "character": "Protagonista",
+          "text": "Aspettate.",
+          "type": "dialogue"
+        },
+        {
+          "id": 252,
+          "character": "Protagonista",
+          "text": "Ho passato tutta la notte a consegnare regali agli altri e manca soltanto il mio?",
+          "type": "dialogue"
+        },
+        {
+          "id": 253,
+          "character": "Grumpo",
+          "text": "Esatto.",
+          "type": "dialogue"
+        },
+        {
+          "id": 254,
+          "character": "Protagonista",
+          "text": "Allora datemelo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 255,
+          "character": "Grumpo",
+          "text": "Non possiamo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 256,
+          "character": "Protagonista",
+          "text": "Perché?!",
+          "type": "dialogue"
+        },
+        {
+          "id": 257,
+          "character": "Grumpo",
+          "text": "Articolo 27, comma 4. Il regalo deve essere consegnato presso l'abitazione del destinatario.",
+          "type": "dialogue"
+        },
+        {
+          "id": 258,
+          "character": "Protagonista",
+          "text": "MA IL DESTINATARIO SONO IO!",
+          "type": "dialogue"
+        },
+        {
+          "id": 259,
+          "character": "Grumpo",
+          "text": "Articolo 27, comma 5. Il regolamento si applica anche ai dipendenti.",
+          "type": "dialogue"
+        },
+        {
+          "id": 260,
+          "character": "Protagonista",
+          "text": "Non sono nemmeno un dipendente!",
+          "type": "dialogue"
+        },
+        {
+          "id": 261,
+          "character": "Grumpo",
+          "text": "Infatti non ti paghiamo.",
+          "type": "dialogue"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Capitolo 7: La vera magia del Natale",
+      "background": {
+        "desktop": "images/backgrounds/volo-notturno.png",
+        "mobile": "images/backgrounds/volo-notturno-mobile.png"
+      },
+      "dialogues": [
+        {
+          "id": 262,
+          "character": "Protagonista",
+          "text": "Fiocco, avevi detto di conoscere la procedura per sbloccare il tempo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 263,
+          "character": "Fiocco",
+          "text": "Certamente.",
+          "type": "dialogue"
+        },
+        {
+          "id": 264,
+          "character": "Protagonista",
+          "text": "E qual è?",
+          "type": "dialogue"
+        },
+        {
+          "id": 265,
+          "character": "Fiocco",
+          "text": "Qual è cosa?",
+          "type": "dialogue"
+        },
+        {
+          "id": 266,
+          "character": "Grumpo",
+          "text": "Qualcuno mi trattenga.",
+          "type": "dialogue"
+        },
+        {
+          "id": 267,
+          "character": "Bussola",
+          "text": "Aspettate! Non avevamo un manuale?",
+          "type": "dialogue"
+        },
+        {
+          "id": 268,
+          "character": "Grumpo",
+          "text": "Il manuale!",
+          "type": "dialogue"
+        },
+        {
+          "id": 269,
+          "character": "Grumpo",
+          "text": "L'ho lasciato al Polo Nord.",
+          "type": "dialogue"
+        },
+        {
+          "id": 270,
+          "character": "Protagonista",
+          "text": "...",
+          "type": "dialogue"
+        },
+        {
+          "id": 271,
+          "character": "Bussola",
+          "text": "Possiamo tornare a prenderlo!",
+          "type": "dialogue"
+        },
+        {
+          "id": 272,
+          "character": "Grumpo",
+          "text": "Con quale slitta?!",
+          "type": "dialogue"
+        },
+        {
+          "id": 273,
+          "character": "Bussola",
+          "text": "Ah, già.",
+          "type": "dialogue"
+        },
+        {
+          "id": 274,
+          "character": "Protagonista",
+          "text": "Chiamiamo Babbo Natale. Lui saprà cosa fare.",
+          "type": "dialogue"
+        },
+        {
+          "id": 275,
+          "text": "📞 Suono di una telefonata.",
+          "type": "dialogue"
+        },
+        {
+          "id": 276,
+          "character": "Babbo Natale",
+          "text": "Pronto?",
+          "type": "dialogue"
+        },
+        {
+          "id": 277,
+          "character": "Protagonista",
+          "text": "Babbo Natale! Abbiamo bloccato il tempo!",
+          "type": "dialogue"
+        },
+        {
+          "id": 278,
+          "character": "Babbo Natale",
+          "text": "Oh, oh, oh!",
+          "type": "dialogue"
+        },
+        {
+          "id": 279,
+          "character": "Protagonista",
+          "text": "Non è divertente!",
+          "type": "dialogue"
+        },
+        {
+          "id": 280,
+          "character": "Babbo Natale",
+          "text": "Scusa, è un riflesso involontario.",
+          "type": "dialogue"
+        },
+        {
+          "id": 281,
+          "character": "Protagonista",
+          "text": "Come possiamo riattivare il Cronostella?",
+          "type": "dialogue"
+        },
+        {
+          "id": 282,
+          "character": "Babbo Natale",
+          "text": "Ascoltami attentamente, {{p.nome}}.",
+          "type": "dialogue"
+        },
+        {
+          "id": 283,
+          "character": "Babbo Natale",
+          "text": "Nei momenti più bui, quando ogni speranza sembra perduta, bisogna ricordare che la vera magia del Natale...",
+          "type": "dialogue"
+        },
+        {
+          "id": 284,
+          "character": "Protagonista",
+          "text": "Sì?",
+          "type": "dialogue"
+        },
+        {
+          "id": 285,
+          "character": "Babbo Natale",
+          "text": "...si trova...",
+          "type": "dialogue"
+        },
+        {
+          "id": 286,
+          "character": "Protagonista",
+          "text": "Dove?!",
+          "type": "dialogue"
+        },
+        {
+          "id": 287,
+          "text": "💤 Si sente russare.",
+          "type": "dialogue"
+        },
+        {
+          "id": 288,
+          "character": "Grumpo",
+          "text": "Di nuovo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 289,
+          "character": "Protagonista",
+          "text": "Non ci credo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 290,
+          "character": "Narratore",
+          "text": "Sembrava ormai tutto perduto.",
+          "type": "dialogue"
+        },
+        {
+          "id": 291,
+          "character": "Narratore",
+          "text": "Ma come ogni protagonista di un film natalizio che si rispetti, {{p.nome}} capì che era arrivato il momento di pronunciare un grande discorso.",
+          "type": "dialogue"
+        },
+        {
+          "id": 292,
+          "character": "Protagonista",
+          "text": "Forse abbiamo sbagliato tutto fin dall'inizio.",
+          "type": "dialogue"
+        },
+        {
+          "id": 293,
+          "character": "Protagonista",
+          "text": "Forse il Natale non riguarda soltanto i regali.",
+          "type": "dialogue"
+        },
+        {
+          "id": 294,
+          "character": "Protagonista",
+          "text": "Riguarda le persone con cui scegliamo di trascorrerlo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 295,
+          "character": "Protagonista",
+          "text": "L'amicizia. La generosità. La capacità di aiutarci nei momenti difficili.",
+          "type": "dialogue"
+        },
+        {
+          "id": 296,
+          "character": "Protagonista",
+          "text": "Perché la vera magia del Natale non è dentro un orologio.",
+          "type": "dialogue"
+        },
+        {
+          "id": 297,
+          "character": "Protagonista",
+          "text": "È dentro ognuno di noi.",
+          "type": "dialogue"
+        },
+        {
+          "id": 298,
+          "character": "Narratore",
+          "text": "Cadde il silenzio. Non successe nulla.",
+          "type": "dialogue"
+        },
+        {
+          "id": 299,
+          "character": "Bussola",
+          "text": "Bello.",
+          "type": "dialogue"
+        },
+        {
+          "id": 300,
+          "character": "Fiocco",
+          "text": "Mi sono quasi commosso.",
+          "type": "dialogue"
+        },
+        {
+          "id": 301,
+          "character": "Grumpo",
+          "text": "Hai finito?",
+          "type": "dialogue"
+        },
+        {
+          "id": 302,
+          "character": "Protagonista",
+          "text": "Sì.",
+          "type": "dialogue"
+        },
+        {
+          "id": 303,
+          "character": "Grumpo",
+          "text": "Bene. Torniamo al problema.",
+          "type": "dialogue"
+        },
+        {
+          "id": 304,
+          "character": "Protagonista",
+          "text": "Nei film funziona sempre!",
+          "type": "dialogue"
+        },
+        {
+          "id": 305,
+          "character": "Grumpo",
+          "text": "Nei film nessuno deve compilare la dichiarazione dei redditi.",
+          "type": "dialogue"
+        },
+        {
+          "id": 306,
+          "character": "Protagonista",
+          "text": "E se provassimo a...",
+          "type": "question",
+          "choices": [
+            {
+              "text": "Cantare una canzone natalizia.",
+              "next": "opzione-a"
+            },
+            {
+              "text": "Abbracciarci tutti insieme.",
+              "next": "opzione-b"
+            },
+            {
+              "text": "Spegnere e riaccendere il Cronostella.",
+              "next": "opzione-c"
+            }
+          ]
+        }
+      ],
+      "choices": {
+        "opzione-a": [
+          {
+            "id": 463,
+            "character": "Protagonista",
+            "text": "E se provassimo a cantare una canzone natalizia?",
+            "type": "dialogue"
+          },
+          {
+            "id": 464,
+            "character": "Bussola",
+            "text": "Adoro cantare!",
+            "type": "dialogue"
+          },
+          {
+            "id": 465,
+            "character": "Fiocco",
+            "text": "Anch'io!",
+            "type": "dialogue"
+          },
+          {
+            "id": 466,
+            "character": "Grumpo",
+            "text": "Io no.",
+            "type": "dialogue"
+          },
+          {
+            "id": 467,
+            "character": "Protagonista",
+            "text": "Nei film natalizi funziona sempre. Tutti cantano insieme e la magia ritorna.",
+            "type": "dialogue"
+          },
+          {
+            "id": 468,
+            "character": "Grumpo",
+            "text": "Non siamo in un musical.",
+            "type": "dialogue"
+          },
+          {
+            "id": 469,
+            "character": "Bussola",
+            "text": "Dai, Grumpo! Uno, due, tre!",
+            "type": "dialogue"
+          },
+          {
+            "id": 470,
+            "character": "Narratore",
+            "text": "Partì una breve melodia natalizia in stile 8-bit, volutamente stonata.",
+            "type": "dialogue"
+          },
+          {
+            "id": 471,
+            "character": "Fiocco",
+            "text": "Aspettate, non ricordo le parole.",
+            "type": "dialogue"
+          },
+          {
+            "id": 472,
+            "character": "Bussola",
+            "text": "Inventale!",
+            "type": "dialogue"
+          },
+          {
+            "id": 473,
+            "character": "Grumpo",
+            "text": "Vi prego, smettetela.",
+            "type": "dialogue"
+          },
+          {
+            "id": 474,
+            "character": "Narratore",
+            "text": "La musica si interruppe.",
+            "type": "dialogue"
+          },
+          {
+            "id": 475,
+            "character": "Protagonista",
+            "text": "Ha funzionato?",
+            "type": "dialogue"
+          },
+          {
+            "id": 476,
+            "character": "Bussola",
+            "text": "Il tempo è ancora fermo.",
+            "type": "dialogue"
+          },
+          {
+            "id": 477,
+            "character": "Grumpo",
+            "text": "In compenso, avete distrutto anche la magia della musica.",
+            "type": "dialogue"
+          },
+          {
+            "id": 478,
+            "character": "Fiocco",
+            "text": "Facciamo un'altra canzone?",
+            "type": "dialogue"
+          },
+          {
+            "id": 479,
+            "character": "Tutti",
+            "text": "NO!",
+            "type": "dialogue"
+          }
+        ],
+        "opzione-b": [
+          {
+            "id": 480,
+            "character": "Protagonista",
+            "text": "E se provassimo ad abbracciarci tutti insieme?",
+            "type": "dialogue"
+          },
+          {
+            "id": 481,
+            "character": "Bussola",
+            "text": "Un abbraccio di gruppo!",
+            "type": "dialogue"
+          },
+          {
+            "id": 482,
+            "character": "Fiocco",
+            "text": "Che bella idea!",
+            "type": "dialogue"
+          },
+          {
+            "id": 483,
+            "character": "Grumpo",
+            "text": "Preferirei essere licenziato.",
+            "type": "dialogue"
+          },
+          {
+            "id": 484,
+            "character": "Protagonista",
+            "text": "Forse il Cronostella si alimenta con l'affetto e l'amicizia.",
+            "type": "dialogue"
+          },
+          {
+            "id": 485,
+            "character": "Grumpo",
+            "text": "Si alimenta con l'energia magica.",
+            "type": "dialogue"
+          },
+          {
+            "id": 486,
+            "character": "Protagonista",
+            "text": "Non puoi saperlo con certezza.",
+            "type": "dialogue"
+          },
+          {
+            "id": 487,
+            "character": "Grumpo",
+            "text": "C'è scritto sulla garanzia.",
+            "type": "dialogue"
+          },
+          {
+            "id": 488,
+            "character": "Bussola",
+            "text": "Vieni qui, Grumpo!",
+            "type": "dialogue"
+          },
+          {
+            "id": 489,
+            "character": "Grumpo",
+            "text": "TOGLIMI QUEL CORNO DALL'ORECCHIO!",
+            "type": "dialogue"
+          },
+          {
+            "id": 490,
+            "character": "Fiocco",
+            "text": "Che bello! Mi sento più caldo!",
+            "type": "dialogue"
+          },
+          {
+            "id": 491,
+            "character": "Protagonista",
+            "text": "Fiocco, per te non è una buona cosa.",
+            "type": "dialogue"
+          },
+          {
+            "id": 492,
+            "character": "Narratore",
+            "text": "Si sentì una goccia d'acqua cadere.",
+            "type": "dialogue"
+          },
+          {
+            "id": 493,
+            "character": "Fiocco",
+            "text": "Ah.",
+            "type": "dialogue"
+          },
+          {
+            "id": 494,
+            "character": "Protagonista",
+            "text": "Niente. Il tempo è ancora fermo.",
+            "type": "dialogue"
+          },
+          {
+            "id": 495,
+            "character": "Grumpo",
+            "text": "E io ho bisogno di un fisioterapista.",
+            "type": "dialogue"
+          }
+        ],
+        "opzione-c": [
+          {
+            "id": 496,
+            "character": "Protagonista",
+            "text": "E se provassimo a spegnere e riaccendere il Cronostella?",
+            "type": "dialogue"
+          },
+          {
+            "id": 497,
+            "character": "Grumpo",
+            "text": "Aspetta.",
+            "type": "dialogue"
+          },
+          {
+            "id": 498,
+            "character": "Grumpo",
+            "text": "Stai suggerendo di risolvere un'anomalia spazio-temporale con un riavvio?",
+            "type": "dialogue"
+          },
+          {
+            "id": 499,
+            "character": "Protagonista",
+            "text": "Con il Wi-Fi funziona.",
+            "type": "dialogue"
+          },
+          {
+            "id": 500,
+            "character": "Bussola",
+            "text": "Anche con il mio navigatore!",
+            "type": "dialogue"
+          },
+          {
+            "id": 501,
+            "character": "Grumpo",
+            "text": "Tu non hai un navigatore.",
+            "type": "dialogue"
+          },
+          {
+            "id": 502,
+            "character": "Bussola",
+            "text": "Ecco perché non funzionava.",
+            "type": "dialogue"
+          },
+          {
+            "id": 503,
+            "character": "Protagonista",
+            "text": "Fiocco, come si spegne?",
+            "type": "dialogue"
+          },
+          {
+            "id": 504,
+            "character": "Fiocco",
+            "text": "Non ne ho idea.",
+            "type": "dialogue"
+          },
+          {
+            "id": 505,
+            "character": "Protagonista",
+            "text": "Ma sei tu l'esperto!",
+            "type": "dialogue"
+          },
+          {
+            "id": 506,
+            "character": "Fiocco",
+            "text": "Certo! Sono esperto di tantissime cose.",
+            "type": "dialogue"
+          },
+          {
+            "id": 507,
+            "character": "Protagonista",
+            "text": "Tipo?",
+            "type": "dialogue"
+          },
+          {
+            "id": 508,
+            "character": "Fiocco",
+            "text": "Non ricordo.",
+            "type": "dialogue"
+          },
+          {
+            "id": 509,
+            "character": "Grumpo",
+            "text": "Controlla se c'è un pulsante di accensione.",
+            "type": "dialogue"
+          }
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "title": "Capitolo 7: La vera magia del Natale",
+      "background": {
+        "desktop": "images/backgrounds/volo-notturno.png",
+        "mobile": "images/backgrounds/volo-notturno-mobile.png"
+      },
+      "selectable": false,
+      "dialogues": [
+        {
+          "id": 307,
+          "character": "Fiocco",
+          "text": "Ragazzi, qui c'è scritto qualcosa.",
+          "type": "dialogue"
+        },
+        {
+          "id": 308,
+          "character": "Protagonista",
+          "text": "Cosa?",
+          "type": "dialogue"
+        },
+        {
+          "id": 309,
+          "character": "Fiocco",
+          "text": "In caso di blocco temporale, tenere premuto il pulsante di accensione per cinque secondi.",
+          "type": "dialogue"
+        },
+        {
+          "id": 310,
+          "character": "Protagonista",
+          "text": "...",
+          "type": "dialogue"
+        },
+        {
+          "id": 311,
+          "character": "Grumpo",
+          "text": "...",
+          "type": "dialogue"
+        },
+        {
+          "id": 312,
+          "character": "Bussola",
+          "text": "...",
+          "type": "dialogue"
+        },
+        {
+          "id": 313,
+          "character": "Protagonista",
+          "text": "Era scritto lì per tutto questo tempo?",
+          "type": "dialogue"
+        },
+        {
+          "id": 314,
+          "character": "Fiocco",
+          "text": "A quanto pare.",
+          "type": "dialogue"
+        },
+        {
+          "id": 315,
+          "character": "Grumpo",
+          "text": "Dammi quell'orologio.",
+          "type": "dialogue"
+        },
+        {
+          "id": 316,
+          "item": "cronostella",
+          "text": "Il Cronostella si illumina.",
+          "type": "dialogue"
+        },
+        {
+          "id": 317,
+          "character": "Narratore",
+          "text": "I fiocchi di neve ricominciano a cadere. L'orologio del campanile riprende a funzionare. La musica natalizia riparte.",
+          "type": "dialogue"
+        },
+        {
+          "id": 318,
+          "character": "Bussola",
+          "text": "Funziona!",
+          "type": "dialogue"
+        },
+        {
+          "id": 319,
+          "character": "Protagonista",
+          "text": "Abbiamo riattivato il tempo!",
+          "type": "dialogue"
+        },
+        {
+          "id": 320,
+          "character": "Fiocco",
+          "text": "Avevate bloccato il tempo?",
+          "type": "dialogue"
+        },
+        {
+          "id": 321,
+          "character": "Grumpo",
+          "text": "Non rispondetegli.",
+          "type": "dialogue"
+        },
+        {
+          "id": 322,
+          "character": "Protagonista",
+          "text": "Possiamo finalmente tornare a casa?",
+          "type": "dialogue"
+        },
+        {
+          "id": 323,
+          "character": "Bussola",
+          "text": "Certamente! Conosco una scorciatoia!",
+          "type": "dialogue"
+        },
+        {
+          "id": 324,
+          "character": "Grumpo",
+          "text": "Stavolta guido io.",
+          "type": "dialogue"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Capitolo 8: Il regalo tanto atteso",
+      "background": {
+        "desktop": "images/backgrounds/soggiorno.png",
+        "mobile": "images/backgrounds/soggiorno-mobile.png"
+      },
+      "dialogues": [
+        {
+          "id": 325,
+          "character": "Narratore",
+          "text": "E così, dopo una notte interminabile, la squadra riuscì a raggiungere l'ultima abitazione.",
+          "type": "dialogue"
+        },
+        {
+          "id": 326,
+          "character": "Narratore",
+          "text": "Quella di {{p.nome}}.",
+          "type": "dialogue"
+        },
+        {
+          "id": 327,
+          "character": "Grumpo",
+          "text": "Ultimo regalo consegnato.",
+          "type": "dialogue"
+        },
+        {
+          "id": 328,
+          "character": "Bussola",
+          "text": "Missione compiuta!",
+          "type": "dialogue"
+        },
+        {
+          "id": 329,
+          "character": "Fiocco",
+          "text": "Quale missione?",
+          "type": "dialogue"
+        },
+        {
+          "id": 330,
+          "character": "Grumpo",
+          "text": "Lascia perdere.",
+          "type": "dialogue"
+        },
+        {
+          "id": 331,
+          "character": "Protagonista",
+          "text": "Quindi è finita?",
+          "type": "dialogue"
+        },
+        {
+          "id": 332,
+          "character": "Grumpo",
+          "text": "Quasi.",
+          "type": "dialogue"
+        },
+        {
+          "id": 333,
+          "character": "Protagonista",
+          "text": "Cosa manca ancora?",
+          "type": "dialogue"
+        },
+        {
+          "id": 334,
+          "character": "Grumpo",
+          "text": "Una breve valutazione della tua esperienza lavorativa.",
+          "type": "dialogue"
+        },
+        {
+          "id": 335,
+          "character": "Protagonista",
+          "text": "No.",
+          "type": "dialogue"
+        },
+        {
+          "id": 336,
+          "character": "Grumpo",
+          "text": "Comprensibile.",
+          "type": "dialogue"
+        },
+        {
+          "id": 337,
+          "character": "Bussola",
+          "text": "È stato un piacere viaggiare insieme!",
+          "type": "dialogue"
+        },
+        {
+          "id": 338,
+          "character": "Protagonista",
+          "text": "Anche per me.",
+          "type": "dialogue"
+        },
+        {
+          "id": 339,
+          "character": "Bussola",
+          "text": "Se un giorno avrai bisogno di indicazioni, sai a chi rivolgerti.",
+          "type": "dialogue"
+        },
+        {
+          "id": 340,
+          "character": "Protagonista",
+          "text": "Assolutamente.",
+          "type": "dialogue"
+        },
+        {
+          "id": 341,
+          "character": "Fiocco",
+          "text": "Piacere! Sono Fiocco!",
+          "type": "dialogue"
+        },
+        {
+          "id": 342,
+          "character": "Protagonista",
+          "text": "Lo so, Fiocco. Lo so.",
+          "type": "dialogue"
+        },
+        {
+          "id": 343,
+          "character": "Grumpo",
+          "text": "Beh, {{p.nome}}...",
+          "type": "dialogue"
+        },
+        {
+          "id": 344,
+          "character": "Grumpo",
+          "text": "Non è stato completamente terribile.",
+          "type": "dialogue"
+        },
+        {
+          "id": 345,
+          "character": "Protagonista",
+          "text": "Mi mancherai anche tu, Grumpo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 346,
+          "character": "Grumpo",
+          "text": "Non esageriamo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 347,
+          "character": "Narratore",
+          "text": "La squadra scomparse attraverso il camino.",
+          "type": "dialogue"
+        },
+        {
+          "id": 348,
+          "character": "Protagonista",
+          "text": "Finalmente.",
+          "type": "dialogue"
+        },
+        {
+          "id": 349,
+          "character": "Protagonista",
+          "text": "Una serata tranquilla, nessun impegno, nessun problema.",
+          "type": "dialogue"
+        },
+        {
+          "id": 350,
+          "character": "Protagonista",
+          "text": "No. Meglio non dirlo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 351,
+          "character": "Protagonista",
+          "text": "Vediamo almeno per cosa ho rischiato di rimanere {{p:bloccato|bloccata}} nel tempo per l'eternità.",
+          "type": "dialogue"
+        },
+        {
+          "id": 352,
+          "text": "Il regalo si apre.",
+          "type": "dialogue"
+        },
+        {
+          "id": 353,
+          "character": "Protagonista",
+          "text": "...",
+          "type": "dialogue"
+        },
+        {
+          "id": 354,
+          "item": "tazza",
+          "text": "Una tazza.",
+          "type": "dialogue",
+          "character": "Protagonista"
+        },
+        {
+          "id": 355,
+          "character": "Protagonista",
+          "text": "Ho attraversato il mondo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 356,
+          "character": "Protagonista",
+          "text": "Ho rischiato di distruggere il continuum spazio-temporale.",
+          "type": "dialogue"
+        },
+        {
+          "id": 357,
+          "character": "Protagonista",
+          "text": "Per una tazza.",
+          "type": "dialogue"
+        },
+        {
+          "id": 358,
+          "text": "📞 Il telefono squilla.",
+          "type": "dialogue"
+        },
+        {
+          "id": 359,
+          "character": "Babbo Natale",
+          "text": "{{p.nome}}! Ottimo lavoro!",
+          "type": "dialogue"
+        },
+        {
+          "id": 360,
+          "character": "Protagonista",
+          "text": "Come ti senti?",
+          "type": "dialogue"
+        },
+        {
+          "id": 361,
+          "character": "Babbo Natale",
+          "text": "Molto meglio! Sto già mangiando qualcosa.",
+          "type": "dialogue"
+        },
+        {
+          "id": 362,
+          "character": "Protagonista",
+          "text": "Cosa?",
+          "type": "dialogue"
+        },
+        {
+          "id": 363,
+          "character": "Babbo Natale",
+          "text": "Biscotti.",
+          "type": "dialogue"
+        },
+        {
+          "id": 364,
+          "character": "Protagonista",
+          "text": "...",
+          "type": "dialogue"
+        },
+        {
+          "id": 365,
+          "character": "Babbo Natale",
+          "text": "Comunque, viste le tue prestazioni, abbiamo deciso di rinnovarti il contratto.",
+          "type": "dialogue"
+        },
+        {
+          "id": 366,
+          "character": "Protagonista",
+          "text": "Quale contratto?",
+          "type": "dialogue"
+        },
+        {
+          "id": 367,
+          "character": "Babbo Natale",
+          "text": "Ci vediamo l'anno prossimo!",
+          "type": "dialogue"
+        },
+        {
+          "id": 368,
+          "character": "Protagonista",
+          "text": "L'ANNO PROSSIMO?!",
+          "type": "dialogue"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Epilogo: Il narratore",
+      "background": {
+        "desktop": "images/backgrounds/soggiorno.png",
+        "mobile": "images/backgrounds/soggiorno-mobile.png"
+      },
+      "dialogues": [
+        {
+          "id": 369,
+          "character": "Narratore",
+          "text": "E questa, {{p:caro|cara}} {{p.nome}}, è la storia di come hai salvato il Natale.",
+          "type": "dialogue"
+        },
+        {
+          "id": 370,
+          "character": "Narratore",
+          "text": "Hai affrontato pericoli inimmaginabili.",
+          "type": "dialogue"
+        },
+        {
+          "id": 371,
+          "character": "Narratore",
+          "text": "Hai viaggiato per il mondo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 372,
+          "character": "Narratore",
+          "text": "Hai persino sconfitto le leggi del tempo.",
+          "type": "dialogue"
+        },
+        {
+          "id": 373,
+          "character": "Narratore",
+          "text": "Tutto questo per una tazza.",
+          "type": "dialogue"
+        },
+        {
+          "id": 374,
+          "character": "Narratore",
+          "text": "Spero almeno che ti piaccia.",
+          "type": "dialogue"
+        },
+        {
+          "id": 375,
+          "character": "Narratore",
+          "text": "Quest'anno volevo regalarti qualcosa di diverso dal solito.",
+          "type": "dialogue"
+        },
+        {
+          "id": 376,
+          "character": "Narratore",
+          "text": "Quindi ho pensato: perché non regalarti un'avventura?",
+          "type": "dialogue"
+        },
+        {
+          "id": 377,
+          "character": "Narratore",
+          "text": "E già che c'ero, anche un lavoro non retribuito.",
+          "type": "dialogue"
+        },
+        {
+          "id": 378,
+          "character": "Narratore",
+          "text": "Buon Natale, {{p.nome}}!",
+          "type": "dialogue"
+        },
+        {
+          "id": 379,
+          "text": "🔥 Si sente un rumore provenire dal camino.",
+          "type": "dialogue"
+        },
+        {
+          "id": 380,
+          "character": "Fiocco",
+          "text": "Ehi ciao, io sono Fiocco!",
+          "type": "dialogue"
+        },
+        {
+          "id": 381,
+          "character": "Narratore",
+          "text": "Ancora?!",
+          "type": "dialogue"
+        }
+      ]
+    }
+  ]
+}

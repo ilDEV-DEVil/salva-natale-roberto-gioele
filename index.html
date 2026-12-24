@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="%BASE_URL%favicon.png" />
+    <link rel="apple-touch-icon" href="%BASE_URL%apple-touch-icon.png" />
+    <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
+    <meta name="theme-color" content="#863bff" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Tua Avventura</title>
+
+    <!-- Anteprima di condivisione (WhatsApp, Facebook, ecc.): i crawler non eseguono
+         JS, quindi questi tag NON si aggiornano da soli leggendo story.json — vanno
+         modificati a mano in onboarding, insieme a title/subtitle in story.json.
+         Lo stesso vale per manifest.webmanifest (name/short_name) e per le icone
+         (/apple-touch-icon.png, /icon-192.png, /icon-512.png, usate anche quando
+         l'app viene "aggiunta alla schermata Home" come PWA): se il cliente vuole
+         un'icona personalizzata, sostituisci quei file (stesse dimensioni) e
+         aggiorna anche /favicon.svg o /favicon.png in index.html. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="La Tua Avventura" />
+    <meta property="og:description" content="Una storia interattiva" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
