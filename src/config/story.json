@@ -1,5 +1,5 @@
 {
-  "title": "Missione: Salva il Natale",
+  "title": "Gioele salva il Natale",
   "subtitle": "Una missione (non proprio volontaria) per salvare il Natale",
   "package": 1,
   "landingPageUrl": "https://ildev-devil.github.io/level_up/",
@@ -11,13 +11,13 @@
   "endMessage": "Buon Natale, {{p.nome}}! Grazie per aver salvato il Natale (e per il lavoro non retribuito).",
   "characters": {
     "Narratore": {
-      "image": "",
-      "name": "",
-      "genere": "F"
+      "image": "images/characters/roberto.png",
+      "name": "Roberto (narratore)",
+      "genere": "M"
     },
     "Protagonista": {
-      "image": "",
-      "name": "",
+      "image": "images/characters/gioele.png",
+      "name": "Gioele",
       "genere": "M"
     },
     "Grumpo": {
